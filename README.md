@@ -16,5 +16,5 @@ Vitrine web para apresentar roupas, canecas e outros produtos personalizados em 
 
 ## Formação e estudos
 
-- **Engenharia de Software (EAD)** · Anhanguera · início das aulas em fevereiro de 2027
+- **Engenharia de Software (EAD) · Anhanguera** · Inscrição concluída · Início das aulas: fevereiro de 2027
 - **Em estudo:** JavaScript e SQL
