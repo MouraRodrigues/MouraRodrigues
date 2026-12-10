@@ -1,10 +1,20 @@
 # Gustavo Moura
 
-Trabalho com suporte técnico, investigando problemas e ajudando usuários a voltar a trabalhar. Busco minha primeira oportunidade em desenvolvimento de software, com interesse em full stack. Estudo JavaScript e SQL.
+**Suporte técnico | Em transição para desenvolvimento de software**
 
-**Engenharia de Software (EAD) · Anhanguera · início das aulas em fevereiro de 2027**
+Atuo no diagnóstico de problemas técnicos e no atendimento a usuários. Busco uma oportunidade de estágio em desenvolvimento de software, com interesse em desenvolvimento full stack.
 
 ## Projetos
 
-- **Arena Tática (Counter Breach):** protótipo de jogo tático mobile em Unity 6, voltado para Android e iOS, com foco em controles por toque. Em desenvolvimento.
-- **GMS Personalizados:** vitrine web de roupas, canecas e outros produtos personalizados.
+### Arena Tática (Counter Breach)
+
+Protótipo de jogo tático mobile em desenvolvimento no **Unity 6**, com foco em controles por toque para **Android e iOS**.
+
+### GMS Personalizados
+
+Vitrine web para apresentar roupas, canecas e outros produtos personalizados em um catálogo online.
+
+## Formação e estudos
+
+- **Engenharia de Software (EAD)** · Anhanguera · início das aulas em fevereiro de 2027
+- **Em estudo:** JavaScript e SQL
